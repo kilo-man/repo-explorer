@@ -11,7 +11,7 @@ export default function App() {
   return (
     <main>
       <header className="app-header">
-      <img src={`${import.meta.env.BASR_URL}repot.png`} alt="Repo Explorer Logo" width={100} height={80} />
+      <img src={`${import.meta.env.BASE_URL}repot.png`} alt="Repo Explorer Logo" width={100} height={80} />
       <h1>GitHub Explorer</h1>
       </header>
       <SearchForm onSearch={setUsername} />
